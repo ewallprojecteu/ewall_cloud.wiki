@@ -1,7 +1,7 @@
 # Welcome to eWALL platform wiki pages
 
 ## Content
-* [About eWALL Platfrom] (#about-ewall-platform)
+* [ About eWALL Platfrom ] ( #about-ewall-platform )
  - [Cloud Infrastructure Layer] (cloud-infrastructure-layer)
  - [Data Manager] (data-manager)
  - [Cloud Gateway] (cloud-gateway)
